@@ -1,0 +1,5 @@
+# This file is managed by a template repository
+# https://github.com/pstleu/github-template-terraform-repo
+README.md
+
+.github/renovate.json
