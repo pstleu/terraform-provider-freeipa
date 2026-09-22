@@ -1,6 +1,9 @@
 # This file is managed by a template repository
 # https://github.com/pstleu/github-template-terraform-repo
 .github/CODEOWNERS
+.github/scripts/README.md
+.github/scripts/template-fanout.sh
+.github/workflows/template-fanout.yml
 .github/workflows/test-in-dummy-repo.yml
 AGENTS.md
 CLAUDE.md
