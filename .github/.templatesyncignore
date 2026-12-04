@@ -5,6 +5,9 @@
 # we have scripts for it though in pstleu/shared-scripts
 .dockerignore
 .github/CODEOWNERS
+.github/scripts/README.md
+.github/scripts/template-fanout.sh
+.github/workflows/template-fanout.yml
 .github/workflows/test-in-dummy-repo.yml
 .gitignore
 AGENTS.md
