@@ -1,10 +1,16 @@
-# This file is managed by a template repository
+#
+# DOES NOT SYNC AFTER REPO CREATION
 # https://github.com/pstleu/github-template-terraform-repo
+# set initially from the template repo
+# we have scripts for it though in pstleu/shared-scripts
+.dockerignore
 .github/CODEOWNERS
 .github/scripts/README.md
 .github/scripts/template-fanout.sh
 .github/workflows/template-fanout.yml
 .github/workflows/test-in-dummy-repo.yml
+.gitignore
 AGENTS.md
 CLAUDE.md
+Dockerfile
 README.md
