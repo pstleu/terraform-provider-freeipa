@@ -1,5 +1,11 @@
 # Terraform Freeipa Provider using Terraform Plugin Framework
 
+> [!WARNING]
+> **Deprecated and unmaintained.** This provider is no longer maintained and will not
+> receive further updates, including dependency and security updates. The repository
+> is archived (read-only); existing releases stay available on the Terraform Registry.
+> Use it at your own risk, and pin to a known release if you still depend on it.
+
 _This repository is built from terraform provider scafffolding repo using the [Terraform Plugin Framework](https://github.com/hashicorp/terraform-plugin-framework) SDK. _
 
 
